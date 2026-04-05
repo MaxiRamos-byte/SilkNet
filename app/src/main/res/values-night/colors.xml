@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="background_light">#0A0E14</color>
+    <color name="white">#E0E0E0</color>
+
+    <color name="blue_primary">#9FA8DA</color>
+    <color name="blue_primary_light">#C5CAE9</color>
+    <color name="blue_primary_dark">#000028</color>
+
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#B0BEC5</color>
+
+    <!-- Card colors in dark mode -->
+    <color name="card_background">#1C222B</color>
+</resources>

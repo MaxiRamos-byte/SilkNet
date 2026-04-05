@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/icon_wall" />
+    <foreground android:drawable="@drawable/whatsapp_image_2026_03_09_at_11_49_30_am_artguru" />
+    <monochrome android:drawable="@drawable/whatsapp_image_2026_03_09_at_11_49_30_am_artguru" />
+</adaptive-icon>
